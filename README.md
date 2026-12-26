@@ -22,18 +22,22 @@ I enjoy exploring new concepts, solving programming challenges, and transforming
 - 🧠 Developing problem-solving and algorithmic thinking
 - 🌱 Continuously learning and exploring new technologies
 
-🛠️ TECHNICAL SKILLS
+## 🛠️ TECHNICAL SKILLS
 
-Programming Languages
+**Programming Languages**
 
-"C" (https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-Tools & Development Environment
+**Tools & Development Environment**
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 🎯 AREAS OF INTEREST
 
