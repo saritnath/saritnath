@@ -6,7 +6,7 @@ Turning curiosity into code and ideas into solutions.
 
 Exploring technology, building projects, and continuously improving through hands-on learning.
 
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)" (https://github.com/saritnath)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saritnath)
 
 </div>---
 
